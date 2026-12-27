@@ -59,9 +59,9 @@ Accessibility scores from Lighthouse audits. `landing.html` is light / dark.
 
 ## Reflection
 
-Page 1: Not supplied; add your handwritten reflection scan as `reflection/page1.jpg` or `reflection/page1.png`.
+Page 1: 
 
-Page 2: Not supplied; add your handwritten reflection scan as `reflection/page2.jpg` or `reflection/page2.png`.
+Page 2: 
 
 ## Help and tools used
 
